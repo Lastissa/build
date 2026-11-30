@@ -1,34 +1,37 @@
-# project A
+# COREXchange
 
-One project that serves a React web app and a REST API, deployable on multiple hosting platform using portable design. 
+COREXchange is a planned campus marketplace where students can offer services and rent items from one another.
 
+Students can use skills they already have to earn money. Other students can get help or borrow items without having to buy everything themselves.
 
-## TABLE OF CONTENT
-* [principle](#principles)
-* [primary audience](#primary-audience)
-* [Mvp features](#mvp-features)
+## The idea
 
+COREXchange brings two campus needs together:
 
-## Principles
+- **Services:** students find and offer skills, such as tutoring or design.
+- **Rentals:** students list items that other students can borrow for a set time.
 
-* Backend is the source of truth. React only displays and sends data.
-* The API schema (OpenAPI) is the contract. React types are generated from it.
-* Cloud choice is set by env.
-* Project runs in 2 modes: full (UI + API), API-only.
+The product is being designed with trust in mind. Possible safety features include student verification, clear rental handovers, transaction-based reviews, and a way to handle disputes. These features are planned; they are not implemented yet.
 
-## Primary Audience
+## How it is being built
 
-* Students who have skills they want to render
-* people needing skills on campus
-* Students that have item they want to rent out to make some quick money
-* Student who cannot afford this tools but can pay some substantial amount of money to rent it.
+The first goal is a web app made with Django templates. Django will handle the pages and the business rules. A REST API is planned for later so a mobile app can use the same backend and data.
 
-## MVP FEATURES
-* [ ] Authentication & Authorization
-* [ ] 
+The web pages and the future API should use the same service layer. This keeps the main rules in one place instead of building separate systems for web and mobile.
 
+## Current status
 
-# DOCUMENTATION
-The architechtural desing and other important documentation related to this project can be found in [docs/](docs/)
-* [cloud / deployment management](Docs/env_switch.md)
+This project is at an early stage. The repository currently contains a basic Django project. The marketplace pages, service and rental flows, database models, and REST endpoints are not in place yet.
 
+AWS has not been set up for this project. The AWS document describes a possible setup; it does not mean the app is deployed or using AWS today.
+
+## AWS plan
+
+The proposed hosting path is AWS Elastic Beanstalk for the Django app and Amazon RDS for the production database. AWS is not connected yet. See the [AWS plan](AWS.MD) for the suggested services and steps.
+
+## Project documents
+
+- [Local setup and current project notes](DOCS/SETUP.MD)
+- [Architecture plan](DOCS/ARCHI.MD)
+- [AWS services and deployment plan](AWS.MD)
+- [Internal documentation index](DOCS/INTERNAL.MD)
