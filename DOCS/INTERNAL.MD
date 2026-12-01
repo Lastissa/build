@@ -1,6 +1,6 @@
 # Internal project documents
 
-This page is a guide to the project notes. The root [README](../README.MD) is the short project introduction for AWS hackathon judges and potential investors.
+This page is a guide to the project notes. The root [README](../README.MD) is the short project introduction for AWS hackathon and potential investors.
 
 | Document | What it covers |
 | --- | --- |
